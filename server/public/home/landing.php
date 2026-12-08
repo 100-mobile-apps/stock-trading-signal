@@ -184,6 +184,7 @@ $st = $D['stats'];
   <?php foreach ($S['faq'] as [$q, $a]): ?><details class="lk-faq"><summary><?= $e($q) ?></summary><p class="muted"><?= $e($a) ?></p></details><?php endforeach ?>
   <p class="muted small center" style="margin-top:24px"><?= $e($S['risk']) ?></p>
 </div></section>
+<?php require_once __DIR__ . '/subscription-preview.php'; echo subscription_preview(false); ?>
 </main>
 
 <footer class="lk-foot"><div class="wrap lk-foot-in">

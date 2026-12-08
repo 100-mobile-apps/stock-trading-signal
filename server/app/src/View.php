@@ -297,7 +297,7 @@ HTML;
         $flash = self::flashes();
         $logout = self::postButton('/logout', 'Log out', 'btn sm ghost block');
         return self::head('Admin · ' . $title, ['noindex' => true]) . <<<HTML
-<body class="admin"><div class="shell"><aside class="side"><a class="logo" href="/admin"><i>⛨</i>Admin</a><nav>$nav<div class="sec">Site</div>
+<body class="admin"><link rel="stylesheet" href="/assets/admin-shell.css?v=1"><script defer src="/assets/admin-shell.js?v=1"></script><div class="shell platform-admin"><aside class="side"><a class="logo" href="/admin"><i>⛨</i>Admin</a><nav>$nav<div class="sec">Site</div>
 <a href="/app"><span class="ic">↩</span>Member dashboard</a><a href="/" target="_blank"><span class="ic">↗</span>View website</a></nav>
 <div class="bottom">$logout</div></aside>
 <main class="main"><div class="top"><h1>{$title}</h1><div class="sp"></div>$actions</div>$flash$body</main></div>
