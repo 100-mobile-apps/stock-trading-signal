@@ -17,5 +17,5 @@ function subscription_preview(bool $withEa = false): string
         . '<div class="subscription-preview-grid"><article class="subscription-preview-card"><h3>Signals</h3>'
         . '<p class="subscription-preview-price">$2.00 <span>/ month</span></p>'
         . '<p>Live signals with entry, stop loss and targets, plus signal alerts and the tracked results.</p></article>'
-        . $ea . '</div><p class="subscription-preview-note">A 7-day trial is planned for eligible accounts. Monthly subscriptions renew automatically after the trial until cancelled.</p></section>';
+        . $ea . '</div><p class="subscription-preview-note">A 7-day trial is planned for eligible accounts. Payment and renewal terms will be shown before checkout opens.</p></section>';
 }
