@@ -61,6 +61,7 @@ final class Billing
     /** Starts a checkout. Returns the Paystack URL to redirect the user to. */
     public static function paystackInit(int $userId, string $planCode): string
     {
+        if (!Settings::on('premium_enabled')) throw new ApiError(503, 'payments_off', 'Premium checkout is not open yet. All signals are free.');
         $plan = Plans::byCode($planCode);
         if (!$plan || !$plan['active']) throw new ApiError(404, 'not_found', 'Plan not found.');
         $secret = (string) Config::get('paystack.secret_key', '');

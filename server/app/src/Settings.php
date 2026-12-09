@@ -54,6 +54,8 @@ final class Settings
 
     public static function on(string $k): bool
     {
+        // Releasing paid access requires an explicit server switch as well as admin settings.
+        if ($k === 'premium_enabled' && getenv('STS_PAID_LAUNCH') !== '1') return false;
         return self::get($k) === '1';
     }
 
