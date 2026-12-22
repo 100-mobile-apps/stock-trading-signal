@@ -12,6 +12,7 @@ import 'services/prefs_store.dart';
 import 'services/push_service.dart';
 import 'state/app_state.dart';
 
+import 'promo_strip.dart';
 /// Lets push-notification taps open screens from anywhere.
 final navigatorKey = GlobalKey<NavigatorState>();
 
@@ -47,6 +48,7 @@ class SignalLabApp extends StatelessWidget {
       title: 'Stock Trading Signals',
       navigatorKey: navigatorKey,
       debugShowCheckedModeBanner: false,
+      builder: promoBuilder,
       theme: AppTheme.dark(),
       darkTheme: AppTheme.dark(),
       themeMode: ThemeMode.dark,
